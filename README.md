@@ -2,21 +2,59 @@
 
 External plugins for zod-studio - loaded at runtime via HTTP.
 
+## Stats
+
+- **29 Skills** from Anthropic, Vercel Labs, and community
+- **189 Agents** across 24 categories from OpenClaw
+- **132 Prompts** across 7 categories from Fabric
+- **10 Tools** (JavaScript utilities)
+- **2 MCP** servers
+
 ## Structure
 
 ```
 zod-plugins/
-├── tools/          # JavaScript files (.js)
-├── agents/         # Markdown files (.md)
-├── skills/         # Markdown files (.md)
-├── prompts/        # Markdown files (.md) with categories
-│   ├── analysis/       # 36 analysis patterns from Fabric
-│   ├── creation/       # 50 creation patterns from Fabric
-│   ├── writing/        # 5 writing patterns from Fabric
-│   ├── coding/         # 8 coding patterns from Fabric
-│   ├── security/       # 12 security patterns from Fabric
-│   ├── productivity/   # 10 productivity patterns from Fabric
-│   └── communication/  # 11 communication patterns from Fabric
+├── tools/          # JavaScript tools (10 files)
+├── agents/         # AI agents (189 files, 24 categories)
+│   ├── automation/       # 6 agents
+│   ├── business/         # 13 agents
+│   ├── compliance/       # 4 agents
+│   ├── creative/         # 10 agents
+│   ├── customer-success/ # 3 agents
+│   ├── data/             # 9 agents
+│   ├── development/      # 18 agents
+│   ├── devops/           # 9 agents
+│   ├── ecommerce/        # 7 agents
+│   ├── education/        # 8 agents
+│   ├── finance/          # 9 agents
+│   ├── freelance/        # 4 agents
+│   ├── healthcare/       # 7 agents
+│   ├── hr/               # 8 agents
+│   ├── legal/            # 6 agents
+│   ├── marketing/        # 23 agents
+│   ├── personal/         # 7 agents
+│   ├── productivity/     # 9 agents
+│   ├── real-estate/      # 5 agents
+│   ├── saas/             # 6 agents
+│   ├── security/         # 6 agents
+│   ├── supply-chain/     # 3 agents
+│   └── voice/            # 3 agents
+├── skills/         # Expert skills (29 files)
+│   ├── anthropic-*         # 17 skills from anthropics/skills
+│   ├── composition-*       # 1 skill from vercel-labs/agent-skills
+│   ├── deploy-to-vercel    # 1 skill from vercel-labs/agent-skills
+│   ├── find-skills         # 1 skill from vercel-labs/skills
+│   ├── react-*             # 3 skills from vercel-labs/agent-skills
+│   └── web-*               # 6 skills (original + vercel-labs)
+├── prompts/        # Prompt templates (132 files, 7 categories)
+│   ├── analysis/       # 36 patterns from Fabric
+│   ├── creation/       # 50 patterns from Fabric
+│   ├── coding/         # 8 patterns from Fabric
+│   ├── communication/  # 11 patterns from Fabric
+│   ├── security/       # 12 patterns from Fabric
+│   ├── productivity/   # 10 patterns from Fabric
+│   └── writing/        # 5 patterns from Fabric
+├── mcp/            # MCP servers (2 files)
 └── index.json      # Plugin registry
 ```
 
@@ -26,50 +64,18 @@ zod-plugins/
 Executable JavaScript functions that agents can call.
 
 ### Agents (`.md` files)
-Agent personas with system prompts and behaviors.
+Agent personas with system prompts and behaviors. Source: [awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents)
+
+**Categories:** Automation, Business, Compliance, Creative, Data, Development, DevOps, E-Commerce, Education, Finance, Healthcare, HR, Legal, Marketing, Productivity, Security, and more.
 
 ### Skills (`.md` files)
-Expert personas with specialized knowledge.
+Expert personas with specialized knowledge. Sources:
+- [anthropics/skills](https://github.com/anthropics/skills) - 17 official Anthropic skills
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) - 7 React/Vercel skills
+- [vercel-labs/skills](https://github.com/vercel-labs/skills) - Skill finder
 
 ### Prompts (`.md` files)
-Prompt templates with variables. Includes 132 patterns from [Fabric](https://github.com/danielmiessler/fabric) organized into categories.
-
-## Prompt Categories
-
-### Analysis (36 patterns)
-Patterns for analyzing claims, debates, papers, personalities, security incidents, and more.
-
-**Key patterns:** `analyze_claims`, `analyze_debate`, `analyze_paper`, `analyze_personality`, `analyze_threat_report`, `analyze_malware`, `analyze_risk`, `check_falsifiability`
-
-### Creation (50 patterns)
-Patterns for creating projects, documents, designs, visualizations, and content.
-
-**Key patterns:** `create_coding_project`, `create_design_document`, `create_prd`, `create_slides`, `create_logo`, `create_quiz`, `create_flash_cards`, `create_sigma_rules`
-
-### Writing (5 patterns)
-Patterns for writing, editing, and transforming text.
-
-**Patterns:** `clean_text`, `convert_to_markdown`, `compare_and_contrast`, `capture_thinkers_work`, `apply_ul_tags`
-
-### Coding (8 patterns)
-Patterns for programming, development workflows, and technical tasks.
-
-**Key patterns:** `coding_master`, `create_coding_project`, `create_command`, `create_git_diff_commit`
-
-### Security (12 patterns)
-Patterns for security analysis, threat assessment, and secure design.
-
-**Key patterns:** `analyze_threat_report`, `analyze_malware`, `analyze_incident`, `create_sigma_rules`, `audit_consent`, `ask_secure_by_design_questions`
-
-### Productivity (10 patterns)
-Patterns for learning, summarization, and personal productivity.
-
-**Key patterns:** `create_micro_summary`, `create_5_sentence_summary`, `create_flash_cards`, `create_reading_plan`, `create_quiz`, `create_idea_compass`
-
-### Communication (11 patterns)
-Patterns for presentations, emails, storytelling, and professional communication.
-
-**Key patterns:** `create_formal_email`, `create_slides`, `create_keynote`, `create_newsletter_entry`, `answer_interview_question`
+Prompt templates with variables. Source: [danielmiessler/fabric](https://github.com/danielmiessler/fabric) - 132 patterns across 7 categories.
 
 ## Usage
 
