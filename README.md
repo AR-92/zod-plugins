@@ -14,90 +14,11 @@ External plugins for zod-studio - loaded at runtime via HTTP.
 
 ```
 zod-plugins/
-├── tools/          # JavaScript tools (10 files)
+├── tools/          # JavaScript tools (8 files)
 ├── agents/         # AI agents (189 files, 24 categories)
-│   ├── automation/       # 6 agents
-│   ├── business/         # 13 agents
-│   ├── compliance/       # 4 agents
-│   ├── creative/         # 10 agents
-│   ├── customer-success/ # 3 agents
-│   ├── data/             # 9 agents
-│   ├── development/      # 18 agents
-│   ├── devops/           # 9 agents
-│   ├── ecommerce/        # 7 agents
-│   ├── education/        # 8 agents
-│   ├── finance/          # 9 agents
-│   ├── freelance/        # 4 agents
-│   ├── healthcare/       # 7 agents
-│   ├── hr/               # 8 agents
-│   ├── legal/            # 6 agents
-│   ├── marketing/        # 23 agents
-│   ├── personal/         # 7 agents
-│   ├── productivity/     # 9 agents
-│   ├── real-estate/      # 5 agents
-│   ├── saas/             # 6 agents
-│   ├── security/         # 6 agents
-│   ├── supply-chain/     # 3 agents
-│   └── voice/            # 3 agents
-├── skills/         # Expert skills (927 files)
-│   ├── anthropic-*         # 17 official Anthropic skills
-│   ├── react-*, deploy-*, composition-*  # 7 Vercel skills
-│   ├── *-expert.md         # 4 original skills
-│   └── openclaw/           # 898 OpenClaw skills (27 categories)
-│       ├── development/    # 96 skills (git, refactor, generator, etc.)
-│       ├── social-media/   # 59 skills (twitter, linkedin, reddit, etc.)
-│       ├── utilities/      # 51 skills (cli, tools, converters, etc.)
-│       ├── agent-frameworks/ # 51 skills (mcp, orchestrator, workflow)
-│       ├── media/          # 37 skills (video, audio, image, voice)
-│       ├── ai-core/        # 37 skills (llm, prompt, model config)
-│       ├── research/       # 35 skills (search, scrape, analyze)
-│       ├── devops/         # 30 skills (docker, k8s, terraform, deploy)
-│       ├── data/           # 30 skills (sql, etl, analytics)
-│       ├── writing/        # 27 skills (blog, article, newsletter)
-│       ├── security/       # 24 skills (auth, vuln, audit, password)
-│       ├── productivity/   # 24 skills (task, file, crm, calendar)
-│       ├── finance/        # 22 skills (trading, stock, crypto, budget)
-│       ├── frontend/       # 20 skills (react, css, tailwind, ui)
-│       ├── documents/      # 18 skills (pdf, docx, xlsx, pptx, notion)
-│       ├── web/            # 15 skills (fetch, scrape, http, api)
-│       ├── communication/  # 15 skills (email, calendar, meet)
-│       ├── messaging/      # 14 skills (slack, discord, telegram)
-│       ├── health/         # 13 skills (fitness, meal, symptom)
-│       ├── apple/          # 13 skills (mail, notes, photos, music)
-│       ├── smart-home/     # 11 skills (alexa, home assistant)
-│       ├── backend/        # 11 skills (api, fastapi, graphql)
-│       ├── knowledge/      # 9 skills (obsidian, memory, notes)
-│       ├── testing/        # 8 skills (test, playwright, vitest)
-│       ├── other/          # 224 skills (miscellaneous)
-│       ├── travel/         # 2 skills
-│       └── ecommerce/      # 2 skills
+├── skills/         # Expert skills (927 files, 31 categories)
 ├── prompts/        # Prompt templates (132 files, 7 categories)
-│   ├── analysis/       # 36 patterns from Fabric
-│   ├── creation/       # 50 patterns from Fabric
-│   ├── coding/         # 8 patterns from Fabric
-│   ├── communication/  # 11 patterns from Fabric
-│   ├── security/       # 12 patterns from Fabric
-│   ├── productivity/   # 10 patterns from Fabric
-│   └── writing/        # 5 patterns from Fabric
 ├── mcp/            # MCP server configs (42 files, 15 categories)
-│   └── servers/
-│       ├── ai/               # 2 (sequential-thinking, memory)
-│       ├── browser/          # 2 (puppeteer, playwright)
-│       ├── cloud-storage/    # 1 (gdrive)
-│       ├── communication/    # 2 (slack, atlassian)
-│       ├── databases/        # 9 (postgres, sqlite, mysql, mongodb, redis, duckdb, bigquery, neon, airtable)
-│       ├── devops/           # 2 (docker, e2b)
-│       ├── file-systems/     # 2 (filesystem, golang-filesystem)
-│       ├── location/         # 1 (google-maps)
-│       ├── monitoring/       # 2 (sentry, raygun)
-│       ├── note-taking/      # 3 (notion, obsidian, confluence)
-│       ├── project-management/ # 2 (linear, jira)
-│       ├── search/           # 5 (brave, kagi, exa, tavily, everything-search)
-│       ├── version-control/  # 3 (git, github, gitlab)
-│       ├── web/              # 3 (fetch, firecrawl, brightdata)
-│       ├── development/      # 1 (everything)
-│       ├── all-servers.json  # All 40 servers combined
-│       └── README.md         # MCP documentation
 └── index.json      # Plugin registry
 ```
 
