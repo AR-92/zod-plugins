@@ -2,7 +2,6 @@
   "name": "zod-plugins",
   "version": "1.0.0",
   "description": "External plugins for zod-studio - loaded at runtime via HTTP",
-  "type": "module",
   "private": true,
   "keywords": [
     "zod",
@@ -23,8 +22,8 @@
     "README.md"
   ],
   "scripts": {
-    "serve": "npx serve .",
-    "validate": "node scripts/validate-plugins.js"
+    "build": "bun run build.ts",
+    "serve": "bunx serve ."
   },
   "repository": {
     "type": "git",
