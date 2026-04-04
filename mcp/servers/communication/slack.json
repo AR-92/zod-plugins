@@ -1,8 +1,4 @@
 {
-  "name": "slack",
-  "description": "Slack messaging and channel management",
-  "category": "communication",
-  "source": "official",
   "mcpServers": {
     "slack": {
       "command": "npx",

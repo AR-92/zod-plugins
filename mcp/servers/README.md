@@ -1,64 +1,52 @@
 # MCP Server Configurations
 
-Client-side JSON configurations for Model Context Protocol (MCP) servers.
+Client-side JSON configs for Model Context Protocol servers.
 
 ## Structure
 
 ```
 mcp/servers/
-├── official/           # Official modelcontextprotocol/servers (16)
-│   ├── filesystem.json
-│   ├── git.json
-│   ├── github.json
-│   └── ...
-├── community/          # Community MCP servers (25)
-│   ├── playwright-mcp.json
-│   ├── mcp-atlassian.json
-│   └── ...
-├── file-systems.json   # Combined: all filesystem servers
-├── databases.json      # Combined: all database servers
-├── search.json         # Combined: all search servers
-└── all-servers.json    # Master: all servers combined
+├── ai/               # 2 servers (sequential-thinking, memory)
+├── browser/          # 2 servers (puppeteer, playwright)
+├── cloud-storage/    # 1 server (google-drive)
+├── communication/    # 2 servers (slack, atlassian)
+├── databases/        # 9 servers (postgres, sqlite, mysql, mongodb, redis, duckdb, bigquery, neon, airtable)
+├── devops/           # 2 servers (docker, e2b-sandbox)
+├── file-systems/     # 2 servers (filesystem, golang-filesystem)
+├── location/         # 1 server (google-maps)
+├── monitoring/       # 2 servers (sentry, raygun)
+├── note-taking/      # 3 servers (notion, obsidian, confluence)
+├── project-management/ # 2 servers (linear, jira)
+├── search/           # 5 servers (brave, kagi, exa, tavily, everything-search)
+├── version-control/  # 3 servers (git, github, gitlab)
+├── web/              # 3 servers (fetch, firecrawl, brightdata)
+├── development/      # 1 server (everything)
+└── all-servers.json  # All 41 servers combined
 ```
-
-## Categories
-
-| Category | Count | Servers |
-|----------|-------|---------|
-| file-systems | 3 | filesystem, everything-search, golang-filesystem |
-| version-control | 4 | git, github, gitlab, github-mcp-server |
-| databases | 8 | postgres, sqlite, neon, redis, mongo, mysql, bigquery, duckdb |
-| search | 5 | brave-search, kagi, exa, tavily, everything-search |
-| browser | 2 | puppeteer, playwright |
-| web | 3 | fetch, firecrawl, brightdata |
-| communication | 3 | slack, atlassian, jira |
-| monitoring | 2 | sentry, raygun |
-| note-taking | 3 | notion, obsidian, confluence |
-| project-management | 2 | linear, jira |
-| devops | 2 | docker, e2b |
-| sandbox | 1 | e2b |
-| location | 1 | google-maps |
-| ai | 2 | sequentialthinking, memory |
-| cloud-storage | 1 | gdrive |
 
 ## Usage
 
-Copy the JSON from any server file into your MCP client config:
+Each `.json` file contains a complete MCP server config ready to use.
+
+Copy the `mcpServers` object from any file into your MCP client config:
 
 ```json
 {
   "mcpServers": {
-    "filesystem": {
+    "github": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/dir"]
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "your-token"
+      }
     }
   }
 }
 ```
 
-Or use the combined category files to enable multiple servers at once.
+Use `all-servers.json` to enable every server at once.
 
 ## Sources
 
-- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - Official servers
-- [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) - Community curated
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - 16 official servers
+- [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) - 25 community servers

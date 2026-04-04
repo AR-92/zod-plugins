@@ -1,8 +1,4 @@
 {
-  "name": "github",
-  "description": "GitHub API - repos, PRs, issues, actions",
-  "category": "version-control",
-  "source": "official",
   "mcpServers": {
     "github": {
       "command": "npx",

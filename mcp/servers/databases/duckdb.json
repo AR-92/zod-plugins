@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "duckdb": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-duckdb",
+        "/path/to/database.duckdb"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "kagi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@ac3xx/mcp-servers-kagi"
+      ],
+      "env": {
+        "KAGI_API_KEY": "${KAGI_API_KEY}"
+      }
+    }
+  }
+}

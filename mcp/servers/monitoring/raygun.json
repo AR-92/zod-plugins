@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "raygun": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-raygun"
+      ],
+      "env": {
+        "RAYGUN_API_KEY": "${RAYGUN_KEY}"
+      }
+    }
+  }
+}

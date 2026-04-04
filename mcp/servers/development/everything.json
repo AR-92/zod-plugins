@@ -1,8 +1,4 @@
 {
-  "name": "everything",
-  "description": "Reference server with all MCP features",
-  "category": "development",
-  "source": "official",
   "mcpServers": {
     "everything": {
       "command": "npx",

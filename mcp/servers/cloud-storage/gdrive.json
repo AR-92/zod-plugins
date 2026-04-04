@@ -1,8 +1,4 @@
 {
-  "name": "gdrive",
-  "description": "Google Drive file access and search",
-  "category": "cloud-storage",
-  "source": "official",
   "mcpServers": {
     "gdrive": {
       "command": "npx",

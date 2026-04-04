@@ -1,8 +1,4 @@
 {
-  "name": "filesystem",
-  "description": "Local file system access - read, write, manage files",
-  "category": "file-systems",
-  "source": "official",
   "mcpServers": {
     "filesystem": {
       "command": "npx",

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "brightdata": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "brightdata-mcp"
+      ],
+      "env": {
+        "BRIGHT_DATA_API_KEY": "${BRIGHT_DATA_KEY}"
+      }
+    }
+  }
+}

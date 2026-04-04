@@ -7,7 +7,7 @@ External plugins for zod-studio - loaded at runtime via HTTP.
 - **927 Skills** from OpenClaw (898), Anthropic (17), Vercel Labs (8), and original (4)
 - **189 Agents** across 24 categories from OpenClaw
 - **132 Prompts** across 7 categories from Fabric
-- **58 MCP Configs** across 16 categories (official + community servers)
+- **42 MCP Configs** across 15 categories (40 servers from official + community)
 - **8 Tools** (JavaScript utilities)
 
 ## Structure
@@ -79,27 +79,25 @@ zod-plugins/
 │   ├── security/       # 12 patterns from Fabric
 │   ├── productivity/   # 10 patterns from Fabric
 │   └── writing/        # 5 patterns from Fabric
-├── mcp/            # MCP server configs (58 files)
-│   ├── servers/
-│   │   ├── file-systems/     # 2 configs (filesystem, golang-filesystem)
-│   │   ├── version-control/  # 4 configs (git, github, gitlab)
-│   │   ├── databases/        # 9 configs (postgres, sqlite, mongodb, redis, mysql, etc.)
-│   │   ├── search/           # 5 configs (brave, kagi, exa, tavily, everything-search)
-│   │   ├── browser/          # 2 configs (puppeteer, playwright)
-│   │   ├── web/              # 3 configs (fetch, firecrawl, brightdata)
-│   │   ├── communication/    # 2 configs (slack, atlassian)
-│   │   ├── monitoring/       # 2 configs (sentry, raygun)
-│   │   ├── note-taking/      # 3 configs (notion, obsidian, confluence)
-│   │   ├── project-management/ # 2 configs (linear, jira)
-│   │   ├── devops/           # 1 config (docker)
-│   │   ├── sandbox/          # 1 config (e2b)
-│   │   ├── location/         # 1 config (google-maps)
-│   │   ├── ai/               # 2 configs (sequentialthinking, memory)
-│   │   ├── cloud-storage/    # 1 config (gdrive)
-│   │   ├── development/      # 1 config (everything)
-│   │   ├── *.json            # 16 combined category configs
-│   │   ├── all-servers.json  # Master config with all servers
-│   │   └── README.md         # MCP documentation
+├── mcp/            # MCP server configs (42 files, 15 categories)
+│   └── servers/
+│       ├── ai/               # 2 (sequential-thinking, memory)
+│       ├── browser/          # 2 (puppeteer, playwright)
+│       ├── cloud-storage/    # 1 (gdrive)
+│       ├── communication/    # 2 (slack, atlassian)
+│       ├── databases/        # 9 (postgres, sqlite, mysql, mongodb, redis, duckdb, bigquery, neon, airtable)
+│       ├── devops/           # 2 (docker, e2b)
+│       ├── file-systems/     # 2 (filesystem, golang-filesystem)
+│       ├── location/         # 1 (google-maps)
+│       ├── monitoring/       # 2 (sentry, raygun)
+│       ├── note-taking/      # 3 (notion, obsidian, confluence)
+│       ├── project-management/ # 2 (linear, jira)
+│       ├── search/           # 5 (brave, kagi, exa, tavily, everything-search)
+│       ├── version-control/  # 3 (git, github, gitlab)
+│       ├── web/              # 3 (fetch, firecrawl, brightdata)
+│       ├── development/      # 1 (everything)
+│       ├── all-servers.json  # All 40 servers combined
+│       └── README.md         # MCP documentation
 └── index.json      # Plugin registry
 ```
 

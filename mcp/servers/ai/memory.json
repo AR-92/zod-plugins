@@ -1,8 +1,4 @@
 {
-  "name": "memory",
-  "description": "Local knowledge graph for persistent memory",
-  "category": "ai",
-  "source": "official",
   "mcpServers": {
     "memory": {
       "command": "npx",

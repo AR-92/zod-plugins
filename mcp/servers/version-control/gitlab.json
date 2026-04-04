@@ -1,8 +1,4 @@
 {
-  "name": "gitlab",
-  "description": "GitLab API - projects, issues, CI/CD, merge requests",
-  "category": "version-control",
-  "source": "official",
   "mcpServers": {
     "gitlab": {
       "command": "npx",

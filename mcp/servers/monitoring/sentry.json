@@ -1,8 +1,4 @@
 {
-  "name": "sentry",
-  "description": "Sentry error tracking and performance monitoring",
-  "category": "monitoring",
-  "source": "official",
   "mcpServers": {
     "sentry": {
       "command": "npx",

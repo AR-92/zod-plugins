@@ -1,8 +1,4 @@
 {
-  "name": "google-maps",
-  "description": "Google Maps - directions, places, geocoding",
-  "category": "location",
-  "source": "official",
   "mcpServers": {
     "google-maps": {
       "command": "npx",

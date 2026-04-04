@@ -1,8 +1,4 @@
 {
-  "name": "postgres",
-  "description": "PostgreSQL database - schema inspection, queries",
-  "category": "databases",
-  "source": "official",
   "mcpServers": {
     "postgres": {
       "command": "npx",

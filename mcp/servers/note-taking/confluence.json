@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "confluence": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "confluence-mcp-server"
+      ],
+      "env": {
+        "CONFLUENCE_URL": "https://your-domain.atlassian.net/wiki",
+        "CONFLUENCE_API_TOKEN": "${CONFLUENCE_TOKEN}"
+      }
+    }
+  }
+}
