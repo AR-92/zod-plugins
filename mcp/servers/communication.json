@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "slack": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-slack"
+      ],
+      "env": {
+        "SLACK_BOT_TOKEN": "${SLACK_TOKEN}",
+        "SLACK_TEAM_ID": "${SLACK_TEAM}"
+      }
+    },
+    "mcp-atlassian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-atlassian"
+      ],
+      "env": {
+        "JIRA_URL": "https://your-domain.atlassian.net",
+        "JIRA_API_TOKEN": "${JIRA_TOKEN}",
+        "CONFLUENCE_URL": "https://your-domain.atlassian.net/wiki",
+        "CONFLUENCE_API_TOKEN": "${CONFLUENCE_TOKEN}"
+      }
+    }
+  },
+  "name": "communication",
+  "description": "communication MCP servers",
+  "type": "combined"
+}

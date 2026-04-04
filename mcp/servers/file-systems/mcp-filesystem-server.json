@@ -1,0 +1,16 @@
+{
+  "name": "mcp-filesystem-server",
+  "description": "Golang filesystem server implementation",
+  "category": "file-systems",
+  "source": "official",
+  "mcpServers": {
+    "mcp-filesystem-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-filesystem-server",
+        "/path/to/dir"
+      ]
+    }
+  }
+}

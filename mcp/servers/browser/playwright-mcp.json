@@ -1,0 +1,15 @@
+{
+  "name": "playwright-mcp",
+  "description": "Browser automation via Playwright",
+  "category": "browser",
+  "source": "official",
+  "mcpServers": {
+    "playwright-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@executeautomation/playwright-mcp-server"
+      ]
+    }
+  }
+}

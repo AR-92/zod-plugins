@@ -1,0 +1,18 @@
+{
+  "name": "e2b-mcp",
+  "description": "E2B secure code execution sandbox",
+  "category": "sandbox",
+  "source": "official",
+  "mcpServers": {
+    "e2b-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@e2b/mcp"
+      ],
+      "env": {
+        "E2B_API_KEY": "${E2B_API_KEY}"
+      }
+    }
+  }
+}

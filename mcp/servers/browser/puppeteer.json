@@ -1,0 +1,15 @@
+{
+  "name": "puppeteer",
+  "description": "Browser automation via Puppeteer",
+  "category": "browser",
+  "source": "official",
+  "mcpServers": {
+    "puppeteer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ]
+    }
+  }
+}

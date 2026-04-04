@@ -1,0 +1,19 @@
+{
+  "name": "gitlab",
+  "description": "GitLab API - projects, issues, CI/CD, merge requests",
+  "category": "version-control",
+  "source": "official",
+  "mcpServers": {
+    "gitlab": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-gitlab"
+      ],
+      "env": {
+        "GITLAB_PERSONAL_ACCESS_TOKEN": "${GITLAB_TOKEN}",
+        "GITLAB_API_URL": "https://gitlab.com"
+      }
+    }
+  }
+}

@@ -7,8 +7,8 @@ External plugins for zod-studio - loaded at runtime via HTTP.
 - **927 Skills** from OpenClaw (898), Anthropic (17), Vercel Labs (8), and original (4)
 - **189 Agents** across 24 categories from OpenClaw
 - **132 Prompts** across 7 categories from Fabric
-- **10 Tools** (JavaScript utilities)
-- **2 MCP** servers
+- **58 MCP Configs** across 16 categories (official + community servers)
+- **8 Tools** (JavaScript utilities)
 
 ## Structure
 
@@ -79,7 +79,27 @@ zod-plugins/
 │   ├── security/       # 12 patterns from Fabric
 │   ├── productivity/   # 10 patterns from Fabric
 │   └── writing/        # 5 patterns from Fabric
-├── mcp/            # MCP servers (2 files)
+├── mcp/            # MCP server configs (58 files)
+│   ├── servers/
+│   │   ├── file-systems/     # 2 configs (filesystem, golang-filesystem)
+│   │   ├── version-control/  # 4 configs (git, github, gitlab)
+│   │   ├── databases/        # 9 configs (postgres, sqlite, mongodb, redis, mysql, etc.)
+│   │   ├── search/           # 5 configs (brave, kagi, exa, tavily, everything-search)
+│   │   ├── browser/          # 2 configs (puppeteer, playwright)
+│   │   ├── web/              # 3 configs (fetch, firecrawl, brightdata)
+│   │   ├── communication/    # 2 configs (slack, atlassian)
+│   │   ├── monitoring/       # 2 configs (sentry, raygun)
+│   │   ├── note-taking/      # 3 configs (notion, obsidian, confluence)
+│   │   ├── project-management/ # 2 configs (linear, jira)
+│   │   ├── devops/           # 1 config (docker)
+│   │   ├── sandbox/          # 1 config (e2b)
+│   │   ├── location/         # 1 config (google-maps)
+│   │   ├── ai/               # 2 configs (sequentialthinking, memory)
+│   │   ├── cloud-storage/    # 1 config (gdrive)
+│   │   ├── development/      # 1 config (everything)
+│   │   ├── *.json            # 16 combined category configs
+│   │   ├── all-servers.json  # Master config with all servers
+│   │   └── README.md         # MCP documentation
 └── index.json      # Plugin registry
 ```
 
@@ -103,6 +123,14 @@ Expert personas with specialized knowledge. Sources:
 
 ### Prompts (`.md` files)
 Prompt templates with variables. Source: [danielmiessler/fabric](https://github.com/danielmiessler/fabric) - 132 patterns across 7 categories.
+
+### MCP Configs (`.json` files)
+Client-side Model Context Protocol server configurations. Sources:
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - 16 official servers
+- [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) - 25 community servers
+- 16 combined category configs + 1 master config
+
+**Categories:** file-systems, version-control, databases, search, browser, web, communication, monitoring, note-taking, project-management, devops, sandbox, location, ai, cloud-storage, development.
 
 ## Usage
 

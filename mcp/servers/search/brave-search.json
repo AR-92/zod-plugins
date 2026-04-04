@@ -1,0 +1,18 @@
+{
+  "name": "brave-search",
+  "description": "Web search via Brave Search API",
+  "category": "search",
+  "source": "official",
+  "mcpServers": {
+    "brave-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-brave-search"
+      ],
+      "env": {
+        "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+      }
+    }
+  }
+}

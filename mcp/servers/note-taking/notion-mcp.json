@@ -1,0 +1,18 @@
+{
+  "name": "notion-mcp",
+  "description": "Notion workspace integration",
+  "category": "note-taking",
+  "source": "official",
+  "mcpServers": {
+    "notion-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "notion-mcp-server"
+      ],
+      "env": {
+        "NOTION_API_KEY": "${NOTION_TOKEN}"
+      }
+    }
+  }
+}

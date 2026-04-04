@@ -1,0 +1,18 @@
+{
+  "name": "exa-mcp",
+  "description": "Exa AI web search API",
+  "category": "search",
+  "source": "official",
+  "mcpServers": {
+    "exa-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "exa-mcp-server"
+      ],
+      "env": {
+        "EXA_API_KEY": "${EXA_API_KEY}"
+      }
+    }
+  }
+}

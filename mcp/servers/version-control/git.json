@@ -1,0 +1,16 @@
+{
+  "name": "git",
+  "description": "Git repository operations - read, search, analyze",
+  "category": "version-control",
+  "source": "official",
+  "mcpServers": {
+    "git": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-git",
+        "/path/to/repo"
+      ]
+    }
+  }
+}

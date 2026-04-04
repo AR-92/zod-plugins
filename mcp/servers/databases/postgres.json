@@ -1,0 +1,16 @@
+{
+  "name": "postgres",
+  "description": "PostgreSQL database - schema inspection, queries",
+  "category": "databases",
+  "source": "official",
+  "mcpServers": {
+    "postgres": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://localhost:5432/dbname"
+      ]
+    }
+  }
+}

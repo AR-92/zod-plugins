@@ -1,0 +1,15 @@
+{
+  "name": "sequentialthinking",
+  "description": "Multi-step reasoning and problem solving",
+  "category": "ai",
+  "source": "official",
+  "mcpServers": {
+    "sequentialthinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequentialthinking"
+      ]
+    }
+  }
+}

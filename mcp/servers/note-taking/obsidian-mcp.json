@@ -1,0 +1,16 @@
+{
+  "name": "obsidian-mcp",
+  "description": "Obsidian vault access",
+  "category": "note-taking",
+  "source": "official",
+  "mcpServers": {
+    "obsidian-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-obsidian",
+        "/path/to/vault"
+      ]
+    }
+  }
+}

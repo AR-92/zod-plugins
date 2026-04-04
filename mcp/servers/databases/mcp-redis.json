@@ -1,0 +1,18 @@
+{
+  "name": "mcp-redis",
+  "description": "Redis data management and search",
+  "category": "databases",
+  "source": "official",
+  "mcpServers": {
+    "mcp-redis": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@redis/mcp-redis"
+      ],
+      "env": {
+        "REDIS_URL": "redis://localhost:6379"
+      }
+    }
+  }
+}

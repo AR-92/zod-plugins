@@ -1,0 +1,15 @@
+{
+  "name": "mcp-everything-search",
+  "description": "Windows file search via Everything SDK",
+  "category": "search",
+  "source": "official",
+  "mcpServers": {
+    "mcp-everything-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-everything-search"
+      ]
+    }
+  }
+}

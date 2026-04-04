@@ -1,0 +1,19 @@
+{
+  "name": "mcp-server-bigquery",
+  "description": "Google BigQuery read-only SQL queries",
+  "category": "databases",
+  "source": "official",
+  "mcpServers": {
+    "mcp-server-bigquery": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-bigquery"
+      ],
+      "env": {
+        "BIGQUERY_PROJECT_ID": "${PROJECT_ID}",
+        "GOOGLE_APPLICATION_CREDENTIALS": "${CREDENTIALS_PATH}"
+      }
+    }
+  }
+}

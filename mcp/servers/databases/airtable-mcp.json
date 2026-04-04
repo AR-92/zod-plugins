@@ -1,0 +1,18 @@
+{
+  "name": "airtable-mcp",
+  "description": "Airtable database read/write with schema inspection",
+  "category": "databases",
+  "source": "official",
+  "mcpServers": {
+    "airtable-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "airtable-mcp-server"
+      ],
+      "env": {
+        "AIRTABLE_API_KEY": "${AIRTABLE_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "fetch",
+  "description": "Fetch and process web content",
+  "category": "web",
+  "source": "official",
+  "mcpServers": {
+    "fetch": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-fetch"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gdrive": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-gdrive"
+      ]
+    }
+  },
+  "name": "cloud-storage",
+  "description": "cloud-storage MCP servers",
+  "type": "combined"
+}

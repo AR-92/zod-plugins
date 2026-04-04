@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "everything": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-everything"
+      ]
+    }
+  },
+  "name": "development",
+  "description": "development MCP servers",
+  "type": "combined"
+}

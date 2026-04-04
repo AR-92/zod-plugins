@@ -1,0 +1,16 @@
+{
+  "name": "sqlite",
+  "description": "SQLite database operations with analysis",
+  "category": "databases",
+  "source": "official",
+  "mcpServers": {
+    "sqlite": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sqlite",
+        "/path/to/database.db"
+      ]
+    }
+  }
+}

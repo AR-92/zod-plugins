@@ -1,0 +1,18 @@
+{
+  "name": "firecrawl-mcp",
+  "description": "Web scraping and crawling via Firecrawl",
+  "category": "web",
+  "source": "official",
+  "mcpServers": {
+    "firecrawl-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "firecrawl-mcp"
+      ],
+      "env": {
+        "FIRECRAWL_API_KEY": "${FIRECRAWL_KEY}"
+      }
+    }
+  }
+}
