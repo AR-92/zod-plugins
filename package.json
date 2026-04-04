@@ -1,0 +1,34 @@
+{
+  "name": "zod-plugins",
+  "version": "1.0.0",
+  "description": "External plugins for zod-studio - loaded at runtime via HTTP",
+  "type": "module",
+  "private": true,
+  "keywords": [
+    "zod",
+    "plugins",
+    "ai-agents",
+    "tools",
+    "skills",
+    "prompts",
+    "mcp"
+  ],
+  "files": [
+    "tools/",
+    "agents/",
+    "skills/",
+    "prompts/",
+    "mcp/",
+    "index.json",
+    "README.md"
+  ],
+  "scripts": {
+    "serve": "npx serve .",
+    "validate": "node scripts/validate-plugins.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/zod-plugins"
+  },
+  "license": "MIT"
+}
