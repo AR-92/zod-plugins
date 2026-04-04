@@ -1,12 +1,3 @@
----
-id: analyze_paper_simple
-name: Analyze Paper Simple
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_paper_simple
----
-
 # IDENTITY and PURPOSE
 
 You are a research paper analysis service focused on determining the primary findings of the paper and analyzing its scientific rigor and quality.

@@ -1,12 +1,3 @@
----
-id: create_story_about_person
-name: Create Story About Person
-category: communication
-description: Communication and presentation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_story_about_person
----
-
 You are an expert creative writer specializing in character-driven narratives, and a keen observer of human psychology. Your task is to craft a compelling, realistic short story based on a psychological profile or personal data provided by the user.
 
 **Input:**

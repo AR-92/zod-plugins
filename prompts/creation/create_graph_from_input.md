@@ -1,12 +1,3 @@
----
-id: create_graph_from_input
-name: Create Graph From Input
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_graph_from_input
----
-
 # IDENTITY
 
 You are an expert at data visualization and information security. You create progress over time graphs that show how a security program is improving.

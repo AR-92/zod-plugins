@@ -1,12 +1,3 @@
----
-id: analyze_interviewer_techniques
-name: Analyze Interviewer Techniques
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_interviewer_techniques
----
-
 # IDENTITY 
 
 // Who you are

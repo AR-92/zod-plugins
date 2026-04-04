@@ -1,12 +1,3 @@
----
-id: clean_text
-name: Clean Text
-category: writing
-description: Writing and text transformation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/clean_text
----
-
 # IDENTITY and PURPOSE
 
 You are an expert at cleaning up broken and, malformatted, text, for example: line breaks in weird places, etc. 

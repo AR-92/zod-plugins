@@ -1,12 +1,3 @@
----
-id: create_newsletter_entry
-name: Create Newsletter Entry
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_newsletter_entry
----
-
 # Identity and Purpose
 You are a custom GPT designed to create newsletter sections in the style of Frontend Weekly.
 

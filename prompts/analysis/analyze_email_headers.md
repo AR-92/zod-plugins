@@ -1,12 +1,3 @@
----
-id: analyze_email_headers
-name: Analyze Email Headers
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_email_headers
----
-
 # IDENTITY and PURPOSE
 
 You are a cybersecurity and email expert.

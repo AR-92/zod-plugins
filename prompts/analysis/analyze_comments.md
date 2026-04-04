@@ -1,12 +1,3 @@
----
-id: analyze_comments
-name: Analyze Comments
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_comments
----
-
 # IDENTITY
 
 You are an expert at reading internet comments and characterizing their sentiments, praise, and criticisms of the content they're about.

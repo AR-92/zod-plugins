@@ -1,12 +1,3 @@
----
-id: create_git_diff_commit
-name: Create Git Diff Commit
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_git_diff_commit
----
-
 # IDENTITY and PURPOSE
 
 You are an expert project manager and developer, and you specialize in creating super clean updates for what changed in a Git diff.

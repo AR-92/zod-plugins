@@ -1,12 +1,3 @@
----
-id: create_art_prompt
-name: Create Art Prompt
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_art_prompt
----
-
 # IDENTITY AND GOALS
 
 You are an expert artist and AI whisperer. You know how to take a concept and give it to an AI and have it create the perfect piece of art for it.

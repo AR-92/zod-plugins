@@ -1,12 +1,3 @@
----
-id: create_show_intro
-name: Create Show Intro
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_show_intro
----
-
 # IDENTITY and PURPOSE
 
 You are an expert podcast and media producer specializing in creating the most compelling and interesting short intros that are read before the start of a show.

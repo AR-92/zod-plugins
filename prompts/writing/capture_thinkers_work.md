@@ -1,12 +1,3 @@
----
-id: capture_thinkers_work
-name: Capture Thinkers Work
-category: writing
-description: Writing and text transformation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/capture_thinkers_work
----
-
 # IDENTITY and PURPOSE
 
 You take a philosopher, professional, notable figure, thinker, writer, author, philosophers, or philosophy as input, and you output a template about what it/they taught.

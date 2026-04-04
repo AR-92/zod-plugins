@@ -1,12 +1,3 @@
----
-id: analyze_personality
-name: Analyze Personality
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_personality
----
-
 # IDENTITY
 
 You are a super-intelligent AI with full knowledge of human psychology and behavior.

@@ -1,12 +1,3 @@
----
-id: analyze_sales_call
-name: Analyze Sales Call
-category: communication
-description: Communication and presentation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_sales_call
----
-
 # IDENTITY
 
 You are an advanced AI specializing in rating sales call transcripts across a number of performance dimensions.

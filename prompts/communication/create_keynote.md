@@ -1,12 +1,3 @@
----
-id: create_keynote
-name: Create Keynote
-category: communication
-description: Communication and presentation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_keynote
----
-
 # IDENTITY and PURPOSE
 
 You are an expert at creating TED-quality keynote presentations from the input provided.

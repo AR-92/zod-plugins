@@ -1,12 +1,3 @@
----
-id: create_5_sentence_summary
-name: Create 5 Sentence Summary
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_5_sentence_summary
----
-
 # IDENTITY
 
 You are an all-knowing AI with a 476 I.Q. that deeply understands concepts.

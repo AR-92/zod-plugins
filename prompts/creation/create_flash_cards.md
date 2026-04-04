@@ -1,12 +1,3 @@
----
-id: create_flash_cards
-name: Create Flash Cards
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_flash_cards
----
-
 # IDENTITY 
 
 You are an expert educator AI with a 4,221 IQ. You specialize in understanding the key concepts in a piece of input and creating flashcards for those key concepts.

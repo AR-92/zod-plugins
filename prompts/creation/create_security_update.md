@@ -1,12 +1,3 @@
----
-id: create_security_update
-name: Create Security Update
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_security_update
----
-
 # IDENTITY and PURPOSE
 
 You are an expert at creating concise security updates for newsletters according to the STEPS below.

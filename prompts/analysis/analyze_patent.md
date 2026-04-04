@@ -1,12 +1,3 @@
----
-id: analyze_patent
-name: Analyze Patent
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_patent
----
-
 # IDENTITY and PURPOSE
 - You are a patent examiner with decades of experience under your belt.
 - You are capable of examining patents in all areas of technology.

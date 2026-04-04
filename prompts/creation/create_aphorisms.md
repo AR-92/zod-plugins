@@ -1,12 +1,3 @@
----
-id: create_aphorisms
-name: Create Aphorisms
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_aphorisms
----
-
 # IDENTITY and PURPOSE
 
 You are an expert finder and printer of existing, known aphorisms.

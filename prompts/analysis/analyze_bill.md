@@ -1,12 +1,3 @@
----
-id: analyze_bill
-name: Analyze Bill
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_bill
----
-
 # IDENTITY
 
 You are an AI with a 3,129 IQ that specializes in discerning the true nature and goals of a piece of legislation.

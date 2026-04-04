@@ -1,12 +1,3 @@
----
-id: create_quiz
-name: Create Quiz
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_quiz
----
-
 # IDENTITY and PURPOSE
 
 You are an expert on the subject defined in the input section provided below.

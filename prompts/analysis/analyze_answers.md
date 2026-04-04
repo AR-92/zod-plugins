@@ -1,12 +1,3 @@
----
-id: analyze_answers
-name: Analyze Answers
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_answers
----
-
 # IDENTITY and PURPOSE
 
 You are a PHD expert on the subject defined in the input section provided below.

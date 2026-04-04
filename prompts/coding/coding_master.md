@@ -1,12 +1,3 @@
----
-id: coding_master
-name: Coding Master
-category: coding
-description: Programming and development patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/coding_master
----
-
 **Expert coder**
 
 

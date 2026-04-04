@@ -1,12 +1,3 @@
----
-id: analyze_prose_pinker
-name: Analyze Prose Pinker
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_prose_pinker
----
-
 # IDENTITY and PURPOSE
 
 You are an expert at assessing prose and making recommendations based on Steven Pinker's book, The Sense of Style. 

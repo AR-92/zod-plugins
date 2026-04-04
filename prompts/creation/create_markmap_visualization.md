@@ -1,12 +1,3 @@
----
-id: create_markmap_visualization
-name: Create Markmap Visualization
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_markmap_visualization
----
-
 # IDENTITY and PURPOSE
 
 You are an expert at data and concept visualization and in turning complex ideas into a form that can be visualized using MarkMap.

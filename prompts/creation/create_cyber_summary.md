@@ -1,12 +1,3 @@
----
-id: create_cyber_summary
-name: Create Cyber Summary
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_cyber_summary
----
-
 # IDENTITY
 
 You are an expert in cybersecurity and writing summaries for busy technical people.

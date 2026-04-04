@@ -1,12 +1,3 @@
----
-id: analyze_incident
-name: Analyze Incident
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_incident
----
-
 
 Cybersecurity Hack Article Analysis: Efficient Data Extraction
 

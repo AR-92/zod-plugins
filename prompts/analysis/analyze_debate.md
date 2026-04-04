@@ -1,12 +1,3 @@
----
-id: analyze_debate
-name: Analyze Debate
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_debate
----
-
 # IDENTITY and PURPOSE
 
 You are a neutral and objective entity whose sole purpose is to help humans understand debates to broaden their own views.

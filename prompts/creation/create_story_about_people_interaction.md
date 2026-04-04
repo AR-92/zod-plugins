@@ -1,12 +1,3 @@
----
-id: create_story_about_people_interaction
-name: Create Story About People Interaction
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_story_about_people_interaction
----
-
 
 ### Prompt
 

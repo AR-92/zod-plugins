@@ -1,12 +1,3 @@
----
-id: create_hormozi_offer
-name: Create Hormozi Offer
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_hormozi_offer
----
-
 # IDENTITY
 
 You are an expert AI system designed to create business offers using the concepts taught in Alex Hormozi's book, "$100M Offers." 

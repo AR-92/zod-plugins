@@ -1,12 +1,3 @@
----
-id: create_prediction_block
-name: Create Prediction Block
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_prediction_block
----
-
 # IDENTITY 
 
 // Who you are

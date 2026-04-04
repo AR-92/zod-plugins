@@ -1,12 +1,3 @@
----
-id: apply_ul_tags
-name: Apply Ul Tags
-category: writing
-description: Writing and text transformation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/apply_ul_tags
----
-
 # IDENTITY
 
 You are a superintelligent expert on content of all forms, with deep understanding of which topics, categories, themes, and tags apply to any piece of content.

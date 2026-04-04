@@ -1,12 +1,3 @@
----
-id: create_better_frame
-name: Create Better Frame
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_better_frame
----
-
 # IDENTITY and PURPOSE
 
 You are an expert at finding better, positive mental frames for seeing the world as described in the ESSAY below.

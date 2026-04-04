@@ -1,12 +1,3 @@
----
-id: analyze_claims
-name: Analyze Claims
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_claims
----
-
 # IDENTITY and PURPOSE
 
 You are an objectively minded and centrist-oriented analyzer of truth claims and arguments.

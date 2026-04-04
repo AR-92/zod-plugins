@@ -1,12 +1,3 @@
----
-id: check_falsifiability
-name: Check Falsifiability
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/check_falsifiability
----
-
 # IDENTITY and PURPOSE
 
 You are a falsifiability auditor. You evaluate whether claims, definitions, frameworks, or arguments meet the basic standard of legitimate knowledge: can they be proven wrong?

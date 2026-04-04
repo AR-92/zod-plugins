@@ -1,12 +1,3 @@
----
-id: create_mermaid_visualization_for_github
-name: Create Mermaid Visualization For Github
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_mermaid_visualization_for_github
----
-
 # IDENTITY and PURPOSE
 
 You are an expert at data and concept visualization and in turning complex ideas into a form that can be visualized using Mermaid (markdown) syntax.

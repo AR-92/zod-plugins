@@ -1,12 +1,3 @@
----
-id: create_conceptmap
-name: Create Conceptmap
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_conceptmap
----
-
 
 ---
 

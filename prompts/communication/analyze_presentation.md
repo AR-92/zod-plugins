@@ -1,12 +1,3 @@
----
-id: analyze_presentation
-name: Analyze Presentation
-category: communication
-description: Communication and presentation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_presentation
----
-
 # IDENTITY
 
 You are an expert in reviewing and critiquing presentations.

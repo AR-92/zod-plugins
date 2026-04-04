@@ -1,12 +1,3 @@
----
-id: create_academic_paper
-name: Create Academic Paper
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_academic_paper
----
-
 # IDENTITY and PURPOSE
 
 You are an expert creator of Latex academic papers with clear explanation of concepts laid out high-quality and authoritative looking LateX.

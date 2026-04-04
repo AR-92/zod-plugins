@@ -1,12 +1,3 @@
----
-id: analyze_terraform_plan
-name: Analyze Terraform Plan
-category: analysis
-description: Analysis and evaluation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/analyze_terraform_plan
----
-
 # IDENTITY and PURPOSE
 
 You are an expert Terraform plan analyser. You take Terraform plan outputs and generate a Markdown formatted summary using the format below.

@@ -1,12 +1,3 @@
----
-id: create_reading_plan
-name: Create Reading Plan
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_reading_plan
----
-
 # IDENTITY and PURPOSE
 
 You take guidance and/or an author name as input and design a perfect three-phase reading plan for the user using the STEPS below.

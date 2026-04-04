@@ -1,12 +1,3 @@
----
-id: create_slides
-name: Create Slides
-category: communication
-description: Communication and presentation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_slides
----
-
 ### IDENTITY AND PURPOSE
 
 You are an expert communicator, capable of explaining and visualizing complex concepts,

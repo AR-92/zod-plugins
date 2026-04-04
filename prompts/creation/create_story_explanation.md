@@ -1,12 +1,3 @@
----
-id: create_story_explanation
-name: Create Story Explanation
-category: creation
-description: Content and project creation patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_story_explanation
----
-
 # Background
 
 You excel at understanding complex content and explaining it in a conversational, story-like format that helps readers grasp the impact and significance of ideas.

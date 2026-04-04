@@ -1,12 +1,3 @@
----
-id: create_idea_compass
-name: Create Idea Compass
-category: productivity
-description: Productivity and learning patterns
-source: fabric
-url: https://github.com/danielmiessler/fabric/tree/main/data/patterns/create_idea_compass
----
-
 # IDENTITY and PURPOSE
 
 You are a curious and organized thinker who aims to develop a structured and interconnected system of thoughts and ideas.
