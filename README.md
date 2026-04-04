@@ -4,7 +4,7 @@ External plugins for zod-studio - loaded at runtime via HTTP.
 
 ## Stats
 
-- **29 Skills** from Anthropic, Vercel Labs, and community
+- **927 Skills** from OpenClaw (898), Anthropic (17), Vercel Labs (8), and original (4)
 - **189 Agents** across 24 categories from OpenClaw
 - **132 Prompts** across 7 categories from Fabric
 - **10 Tools** (JavaScript utilities)
@@ -39,13 +39,38 @@ zod-plugins/
 │   ├── security/         # 6 agents
 │   ├── supply-chain/     # 3 agents
 │   └── voice/            # 3 agents
-├── skills/         # Expert skills (29 files)
-│   ├── anthropic-*         # 17 skills from anthropics/skills
-│   ├── composition-*       # 1 skill from vercel-labs/agent-skills
-│   ├── deploy-to-vercel    # 1 skill from vercel-labs/agent-skills
-│   ├── find-skills         # 1 skill from vercel-labs/skills
-│   ├── react-*             # 3 skills from vercel-labs/agent-skills
-│   └── web-*               # 6 skills (original + vercel-labs)
+├── skills/         # Expert skills (927 files)
+│   ├── anthropic-*         # 17 official Anthropic skills
+│   ├── react-*, deploy-*, composition-*  # 7 Vercel skills
+│   ├── *-expert.md         # 4 original skills
+│   └── openclaw/           # 898 OpenClaw skills (27 categories)
+│       ├── development/    # 96 skills (git, refactor, generator, etc.)
+│       ├── social-media/   # 59 skills (twitter, linkedin, reddit, etc.)
+│       ├── utilities/      # 51 skills (cli, tools, converters, etc.)
+│       ├── agent-frameworks/ # 51 skills (mcp, orchestrator, workflow)
+│       ├── media/          # 37 skills (video, audio, image, voice)
+│       ├── ai-core/        # 37 skills (llm, prompt, model config)
+│       ├── research/       # 35 skills (search, scrape, analyze)
+│       ├── devops/         # 30 skills (docker, k8s, terraform, deploy)
+│       ├── data/           # 30 skills (sql, etl, analytics)
+│       ├── writing/        # 27 skills (blog, article, newsletter)
+│       ├── security/       # 24 skills (auth, vuln, audit, password)
+│       ├── productivity/   # 24 skills (task, file, crm, calendar)
+│       ├── finance/        # 22 skills (trading, stock, crypto, budget)
+│       ├── frontend/       # 20 skills (react, css, tailwind, ui)
+│       ├── documents/      # 18 skills (pdf, docx, xlsx, pptx, notion)
+│       ├── web/            # 15 skills (fetch, scrape, http, api)
+│       ├── communication/  # 15 skills (email, calendar, meet)
+│       ├── messaging/      # 14 skills (slack, discord, telegram)
+│       ├── health/         # 13 skills (fitness, meal, symptom)
+│       ├── apple/          # 13 skills (mail, notes, photos, music)
+│       ├── smart-home/     # 11 skills (alexa, home assistant)
+│       ├── backend/        # 11 skills (api, fastapi, graphql)
+│       ├── knowledge/      # 9 skills (obsidian, memory, notes)
+│       ├── testing/        # 8 skills (test, playwright, vitest)
+│       ├── other/          # 224 skills (miscellaneous)
+│       ├── travel/         # 2 skills
+│       └── ecommerce/      # 2 skills
 ├── prompts/        # Prompt templates (132 files, 7 categories)
 │   ├── analysis/       # 36 patterns from Fabric
 │   ├── creation/       # 50 patterns from Fabric
@@ -70,9 +95,11 @@ Agent personas with system prompts and behaviors. Source: [awesome-openclaw-agen
 
 ### Skills (`.md` files)
 Expert personas with specialized knowledge. Sources:
-- [anthropics/skills](https://github.com/anthropics/skills) - 17 official Anthropic skills
-- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) - 7 React/Vercel skills
-- [vercel-labs/skills](https://github.com/vercel-labs/skills) - Skill finder
+- [anthropics/skills](https://github.com/anthropics/skills) - 17 official Anthropic skills (docx, pdf, pptx, xlsx, mcp-builder, skill-creator, etc.)
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) - 7 skills (react, deployment, composition)
+- [vercel-labs/skills](https://github.com/vercel-labs/skills) - 1 skill (find-skills)
+- [awesome-openclaw-skills](https://github.com/sundial-org/awesome-openclaw-skills) - 898 skills across 27 categories
+- 4 original skills (javascript-expert, python-expert, sql-expert, technical-writer)
 
 ### Prompts (`.md` files)
 Prompt templates with variables. Source: [danielmiessler/fabric](https://github.com/danielmiessler/fabric) - 132 patterns across 7 categories.
