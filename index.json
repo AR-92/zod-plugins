@@ -1252,6 +1252,7 @@
         "skills/social-media/x-mastery.md",
         "skills/social-media/x-trends.md",
         "skills/social-media/xiaohongshu.md",
+        "skills/social-media/xquik-twitter-api.md",
         "skills/social-media/youtube-analytics.md",
         "skills/social-media/youtube-instant-article.md",
         "skills/social-media/youtube-summarizer.md",
@@ -1679,9 +1680,9 @@
   "stats": {
     "tools": 8,
     "agents": 189,
-    "skills": 927,
+    "skills": 928,
     "prompts": 132,
     "mcp": 42,
-    "total": 1298
+    "total": 1299
   }
 }
